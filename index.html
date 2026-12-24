@@ -203,7 +203,7 @@ footer a{color:var(--navy);font-weight:700}
 </header>
 <main id="app"></main>
 <footer id="siteFooter">
- <div>AP Exam Practice v1.2（Geography 試用版 Trial）　© AP Exam Practice</div>
+ <div>AP Exam Practice v1.3（Geography 試用版 Trial）　© AP Exam Practice</div>
  <div style="margin-top:6px">Gmail：<a href="mailto:tectec2029@gmail.com">tectec2029@gmail.com</a></div>
  <div style="margin-top:4px">Instagram：<a href="https://www.instagram.com/app_maths" target="_blank" rel="noopener">@app_maths</a></div>
  <div style="margin-top:10px">免責聲明：本網站所有題目、答案、解釋、圖表及數據只供學習及參考，可能有誤或不完整，不保證準確；請以學校課程、課本及官方考試資料為準。因使用本網站內容而引致的任何損失，本網站概不負責。</div>
@@ -322,7 +322,12 @@ function showHome(msg){
     <button class="btn small" onclick="showNotes('history')">History Notes</button>
     <button class="btn small" onclick="showNotes('geography')">Geography Notes</button>
    </div></section>
-  <div class="subject-grid">${cards}</div>
+  <div class="subject-grid">${cards}<section class="card subject-card">
+   <div class="subject-head"><h2>Integrated Science<span class="trial-badge">Not yet available</span></h2></div>
+   <div class="muted">Questions and notes are being prepared.<br><strong>In preparation</strong></div>
+   <div class="card-actions" style="margin-top:16px">
+    <button class="btn small" disabled>In preparation</button>
+   </div></section></div>
   <div class="tool-grid">
    <button class="card tool-card" onclick="showFilter()"><strong>按課題／題型篩選</strong><span>選科目、課題和題型，再順序或隨機練習</span></button>
    <button class="card tool-card" onclick="showJump()"><strong>輸入題號跳題</strong><span>直接前往第1至1000題任何一題</span></button>
